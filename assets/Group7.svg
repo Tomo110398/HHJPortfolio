@@ -1,0 +1,32 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="197" height="197" viewBox="0 0 197 197" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 7">
+<g id="Rectangle 20">
+<path d="M0 0L150.077 46.9232L197 197H0V0Z" fill="#BEA75C"/>
+<mask id="stroke0_0_1942" fill="white">
+<path d="M0 0L150.077 46.9232L197 197H0V0Z"/>
+</mask>
+<path d="M0 0L150.077 46.9232L197 197H0V0Z" stroke-width="10" stroke-linejoin="round" stroke="#9A4A11" mask="url(#stroke0_0_1942)"/>
+</g>
+<circle id="Ellipse 6" cx="48.4744" cy="78.7224" r="25.2579" fill="#F8F6F1" stroke-width="3" stroke-linejoin="round" stroke="#9A4A11"/>
+<circle id="Ellipse 7" cx="108.97" cy="78.7224" r="25.2579" fill="#F8F6F1" stroke-width="3" stroke-linejoin="round" stroke="#9A4A11"/>
+<g id="Ellipse 8">
+<use xlink:href="#stroke1_0_1942" fill="#9A4A11"/>
+<mask id="stroke2_0_1942" fill="white">
+<use xlink:href="#stroke1_0_1942"/>
+</mask>
+<path d="M126.421 75.088C126.421 86.5737 118.435 82.1511 108.583 82.1511C98.7307 82.1511 90.7441 86.5737 90.7441 75.088C90.7441 63.6023 98.7307 54.2913 108.583 54.2913C118.435 54.2913 126.421 63.6023 126.421 75.088Z" stroke-width="2" stroke="#9A4A11" mask="url(#stroke2_0_1942)"/>
+</g>
+<g id="Ellipse 9">
+<use xlink:href="#stroke3_0_1942" fill="#9A4A11"/>
+<mask id="stroke4_0_1942" fill="white">
+<use xlink:href="#stroke3_0_1942"/>
+</mask>
+<path d="M65.9252 75.088C65.9252 86.5737 57.9386 82.1511 48.0866 82.1511C38.2346 82.1511 30.248 86.5737 30.248 75.088C30.248 63.6023 38.2346 54.2913 48.0866 54.2913C57.9386 54.2913 65.9252 63.6023 65.9252 75.088Z" stroke-width="2" stroke="#9A4A11" mask="url(#stroke4_0_1942)"/>
+</g>
+<path id="Vector 1" d="M90.7441 126.033C96.5536 127.455 109.108 126.809 112.848 112.848" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#9A4A11"/>
+</g>
+<defs>
+<path id="stroke1_0_1942" d="M126.421 75.088C126.421 86.5737 118.435 82.1511 108.583 82.1511C98.7307 82.1511 90.7441 86.5737 90.7441 75.088C90.7441 63.6023 98.7307 54.2913 108.583 54.2913C118.435 54.2913 126.421 63.6023 126.421 75.088Z"/>
+<path id="stroke3_0_1942" d="M65.9252 75.088C65.9252 86.5737 57.9386 82.1511 48.0866 82.1511C38.2346 82.1511 30.248 86.5737 30.248 75.088C30.248 63.6023 38.2346 54.2913 48.0866 54.2913C57.9386 54.2913 65.9252 63.6023 65.9252 75.088Z"/>
+</defs>
+</svg>

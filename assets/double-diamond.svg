@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 976 504">
+  <defs>
+    <marker id="arrow" markerWidth="50" markerHeight="54" refX="24" refY="27" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 48 27 0 54Z" fill="#efe4c7"/>
+    </marker>
+    <g id="diamond" fill="none" stroke="#efe4c7" stroke-width="26" stroke-linecap="round">
+      <path d="M23 242 242 23 Q252 13 262 23 L488 252 262 481 Q252 491 242 481 L23 262 Q13 252 23 242Z"/>
+    </g>
+  </defs>
+  <use href="#diamond"/>
+  <use href="#diamond" transform="translate(976 0) scale(-1 1)"/>
+  <g fill="none" marker-end="url(#arrow)">
+    <path d="M100 165 147 118"/><path d="M340 102 387 149"/>
+    <path d="M100 339 147 386"/><path d="M340 402 387 355"/>
+    <path d="M575 165 622 118"/><path d="M815 102 862 149"/>
+    <path d="M575 339 622 386"/><path d="M815 402 862 355"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="30" text-anchor="middle" fill="#475f80">
+    <text x="159" y="263">DISCOVER</text><text x="352" y="263">DEFINE</text>
+    <text x="639" y="263" fill="#be755c">DEVELOP</text><text x="833" y="263" fill="#be755c">DELIVER</text>
+  </g>
+</svg>

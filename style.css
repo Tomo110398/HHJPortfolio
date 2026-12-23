@@ -1,0 +1,941 @@
+@font-face {
+    font-family: Pretendard;
+    src: url(assets/PretendardVariable.woff2) format("woff2");
+    font-weight: 100 900;
+    font-display: swap
+}
+
+:root {
+    --cream: #efe4c7;
+    --paper: #f8f6f1;
+    --blue: #475f80;
+    --clay: #be755c;
+    --gray: #666;
+    scroll-behavior: smooth
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+body {
+    background: var(--cream);
+    font: 18px/1.5 Pretendard, sans-serif;
+    word-break: keep-all
+}
+
+header,
+section {
+    position: relative;
+    max-width: 1920px;
+    margin: auto;
+    padding-inline: 120px
+}
+
+a {
+    color: inherit;
+    text-decoration: none
+}
+
+button {
+    border: 0;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+    font: inherit
+}
+
+button:focus-visible,
+a:focus-visible,
+.viewport:focus-visible {
+    outline: 3px solid var(--clay);
+    outline-offset: 3px
+}
+
+img {
+    display: block
+}
+
+strong,
+h3,
+h4,
+dt {
+    font-weight: 600
+}
+
+h2,
+.closing,
+.philosophy h3 {
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+em,
+h4,
+#contact h2 {
+    color: var(--clay);
+    font-style: normal
+}
+
+h4,
+#contact h2 {
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 600
+}
+
+address {
+    font-style: normal
+}
+
+header,
+nav,
+h1 a,
+.actions,
+.heading,
+.toolbar,
+.filters,
+.controls,
+.meta,
+.bio,
+aside a,
+dl div,
+dd,
+dd span,
+footer {
+    display: flex;
+    align-items: center
+}
+
+header,
+.heading,
+.toolbar,
+.meta,
+.bio,
+footer {
+    justify-content: space-between
+}
+
+header {
+    height: 77px
+}
+
+h1,
+nav,
+.actions,
+.filters {
+    font: 400 16px/1.2 Pretendard, sans-serif
+}
+
+h1 a {
+    gap: 12px
+}
+
+h1 small {
+    display: block;
+    font-size: inherit;
+    color: #888
+}
+
+nav {
+    gap: 40px
+}
+
+nav a {
+    transition: color .18s
+}
+
+nav a:is(:hover, :active, :focus-visible, [aria-current="location"]) {
+    color: var(--blue)
+}
+
+address a:hover,
+footer a:hover {
+    text-decoration: underline
+}
+
+/* Hero */
+[data-type],
+[data-rise] {
+    display: block
+}
+
+.art img:not(.cloud) {
+    translate: var(--drift-x, 0px) var(--drift-y, 0px);
+    rotate: var(--tilt, 0deg)
+}
+
+#hero {
+    height: 745px;
+    padding-top: 115px
+}
+
+.intro>p {
+    color: var(--blue);
+    font-size: 24px;
+    line-height: 29px;
+    font-weight: 600
+}
+
+.intro h2 {
+    font-size: 120px;
+    color: var(--blue);
+    margin: 0px 0 60px;
+    text-transform: math-auto;
+}
+
+.lead {
+    font-size: 24px;
+    line-height: 37px;
+    margin-top: -4px
+}
+
+.actions {
+    gap: 24px;
+    margin-top: 20px
+}
+
+.actions a {
+    display: grid;
+    place-items: center;
+    background: var(--paper);
+    border-radius: 6px;
+    width: 118px;
+    height: 48px
+}
+
+.actions a {
+    transition: background-color .16s, color .16s
+}
+
+.actions a:is(:hover, :focus-visible) {
+    background: var(--blue);
+    color: white
+}
+
+.actions a:is(:active, [aria-current="location"]),
+.filters button[aria-pressed=true] {
+    background: var(--blue);
+    color: white;
+    border-color: var(--blue)
+}
+
+.art {
+    position: absolute;
+    left: 1090px;
+    top: 75px;
+    width: 712px;
+    height: 595px
+}
+
+.art img {
+    position: absolute
+}
+
+.square {
+    left: 325.5px;
+    top: 367.5px;
+    transform: rotate(21.64deg)
+}
+
+.triangle {
+    left: 344.7px;
+    top: 104.4px;
+    transform: rotate(16.14deg)
+}
+
+.circle {
+    left: 135.5px;
+    top: 247.5px;
+    transform: rotate(-20.94deg)
+}
+
+.star {
+    left: 124px;
+    top: 37.2px;
+    transform: rotate(26.77deg)
+}
+
+section {
+    padding: 100px 120px;
+}
+
+/* Projects */
+#project {
+    /* height: 1138px; */
+    background: var(--paper);
+    overflow: hidden;
+}
+
+.heading p,
+.philosophy p {
+    color: var(--gray);
+    font-size: 24px;
+    line-height: 29px
+}
+
+.toolbar {
+    margin-top: 37px;
+    height: 45px;
+    align-items: flex-start;
+    color: var(--gray)
+}
+
+.filters {
+    gap: 12px;
+    color: #000
+}
+
+.filters button {
+    border: 1px solid var(--blue);
+    border-radius: 100px;
+    padding: 10px 20px;
+}
+
+
+.filters button:hover {
+    background: var(--blue);
+    color: white
+}
+
+#count {
+    margin-top: -5px
+}
+
+.viewport {
+    position: relative;
+    margin: 32px -120px 0;
+    height: 767px;
+    overflow: hidden;
+    touch-action: pan-y;
+    user-select: none
+}
+
+.card {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 1112px;
+    margin-left: -556px;
+    transform: translateX(calc(var(--offset) * 1128px)) scale(.82);
+    opacity: .5;
+    transition: transform .45s ease-in-out, opacity .45s;
+    cursor: pointer;
+    color: var(--blue)
+}
+
+.card.current {
+    transform: translateX(0);
+    opacity: 1;
+    cursor: default
+}
+
+.card-image {
+    overflow: hidden;
+    border-radius: 12px;
+    aspect-ratio: 1112/626
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+    transition: transform .35s ease-out
+}
+
+.card h3 {
+    transition: color .2s
+}
+
+.card:hover img {
+    transform: scale(1.04)
+}
+
+.card:hover h3 {
+    color: var(--clay)
+}
+
+.meta {
+    font-weight: 600;
+    line-height: 22px;
+    margin-top: 20px
+}
+
+.card h3 {
+    font-size: 40px;
+    line-height: 48px;
+    color: #000;
+    margin: 12px 0
+}
+
+.controls { justify-content: center; gap: 24px; margin-top: 28px; }
+.controls[hidden] { display: none; }
+.controls > button:not(:disabled, [aria-disabled="true"]):hover { transform: scale(1.08); }
+.controls > button:is(:disabled, [aria-disabled="true"]) { opacity: .35; cursor: default; }
+.page-count {
+    min-width: 4ch;
+    text-align: center;
+    color: var(--blue);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.sr {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden
+}
+
+/* About Me */
+#about {
+    /* padding-top: 24px; */
+    /* height: 1433px */
+}
+
+.bio {
+    margin-top: 24px;
+    align-items: flex-start
+}
+
+.profile-name {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.profile-name h3 {
+    font-size: 40px;
+    line-height: 48px;
+}
+
+aside strong {
+    display: block;
+    color: var(--blue);
+    margin-top: 12px;
+    line-height: 22px
+}
+
+aside address { margin-top: 40px; }
+aside address a:first-child { margin-top: 0; }
+
+
+
+aside a {
+    gap: 12px;
+    margin-top: 12px
+}
+
+.philosophy {
+    width: 828px
+}
+
+.philosophy h3 {
+    margin: 24px 0;
+    color: var(--blue)
+}
+
+.philosophy p {
+    line-height: 37px;
+    margin: -4px 0 36px
+}
+
+dl {
+    margin-top: 12px
+}
+
+dl div {
+    height: 63px;
+    border-bottom: 1px solid #bbb
+}
+
+dt {
+    width: 142px;
+    color: var(--blue)
+}
+
+dd {
+    gap: 8px
+}
+
+dd span {
+    background: var(--paper);
+    border-radius: 6px;
+    height: 39px;
+    padding: 0 10px;
+    gap: 10px;
+    font-size: 14px
+}
+
+dd img[src$="Group.svg"] {
+    margin: 3px
+}
+
+.career {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin: 63px -1px 0
+}
+
+.career article {
+    border-top: 2px solid black
+}
+
+.career h3 {
+    font-size: 24px;
+    color: var(--blue);
+    margin: 22px 0 12px;
+    line-height: 29px
+}
+
+.career small {
+    font-size: 18px;
+    font-weight: 400;
+    margin-left: 20px
+}
+
+.career p {
+    color: var(--gray);
+    padding: 12px 0 11px;
+    border-bottom: 1px solid #bbb
+}
+
+.career strong {
+    display: block;
+    color: black;
+    line-height: 22px;
+    margin-bottom: 8px
+}
+
+/* Contact */
+#contact {
+    background: var(--blue);
+    color: white;
+}
+
+.closing {
+    margin: 24px 0
+}
+
+.contact-wrap {
+    position: relative;
+}
+
+#contact address {
+    position: absolute;
+    right: 120px;
+    bottom: 0;
+    font-weight: 600;
+    width: 230px
+}
+
+#contact address a {
+    display: block;
+    line-height: 22px;
+    padding: 14px 0;
+    border-bottom: 1px solid #aaa
+}
+
+footer {
+    margin-top: 40px;
+    padding-top: 11px;
+    border-top: 1px solid #aaa;
+    font-size: 14px
+}
+
+@media(min-width:1921px) {
+    #project {
+        box-shadow: 0 0 0 100vw var(--paper);
+        clip-path: inset(0 -100vw)
+    }
+
+    #contact {
+        box-shadow: 0 0 0 100vw var(--blue);
+        clip-path: inset(0 -100vw)
+    }
+}
+
+@media(max-width:960px) {
+
+    header,
+    section {
+        padding-inline: 5vw
+    }
+
+    header {
+        height: 72px
+    }
+
+    h1,
+    nav {
+        font-size: 12px
+    }
+
+    h1 img {
+        width: 42px
+    }
+
+    h1 a {
+        gap: 6px
+    }
+
+    nav {
+        gap: 3vw
+    }
+
+    #hero,
+    #project,
+    #about,
+    #contact {
+        height: auto;
+        padding-block: 40px
+    }
+
+    .intro h2 {
+        font-size: 13vw
+    }
+
+    .intro>p,
+    .lead {
+        font-size: 4.2vw;
+        line-height: 1.55
+    }
+
+    .actions {
+        gap: 12px
+    }
+
+    .art {
+        position: relative;
+        left: auto;
+        top: auto;
+        margin: 28px auto 0;
+        zoom: var(--art-scale)
+    }
+
+    h2,
+    .closing,
+    .philosophy h3 {
+        font-size: 9vw
+    }
+
+    .heading,
+    .bio,
+    .toolbar {
+        display: block
+    }
+
+    .heading p,
+    .philosophy p {
+        margin-top: 12px;
+        font-size: 16px;
+        line-height: 1.6
+    }
+
+    .toolbar {
+        height: auto;
+        margin-top: 24px
+    }
+
+    .filters {
+        gap: 5px;
+        font-size: 14px
+    }
+
+    .filters button {
+        height: 40px
+    }
+
+    #count {
+        display: block;
+        margin-top: 12px;
+        font-size: 14px
+    }
+
+    .viewport {
+        margin: 14px -5vw 0;
+        height: calc(45vw + 158px)
+    }
+
+    .card {
+        width: 80vw;
+        margin-left: -40vw;
+        transform: translateX(calc(var(--offset) * 84vw)) scale(.85);
+        font-size: 15px
+    }
+
+    .card h3 {
+        font-size: 26px;
+        line-height: 1.25;
+        margin: 8px 0
+    }
+
+    .meta {
+        font-size: 13px;
+        margin-top: 12px
+    }
+
+    .controls {
+        gap: 14px;
+        margin-top: 0
+    }
+
+    .controls img {
+        width: 46px
+    }
+
+    aside,
+    .philosophy {
+        width: 100%;
+        height: auto
+    }
+
+    aside a {
+        font-size: 16px
+    }
+
+    .philosophy {
+        margin-top: 36px
+    }
+
+    dl div {
+        height: auto;
+        padding: 12px 0;
+        align-items: flex-start
+    }
+
+    dt {
+        min-width: 90px;
+        width: 25%;
+        font-size: 15px;
+        padding-top: 8px
+    }
+
+    dd {
+        flex: 1;
+        flex-wrap: wrap
+    }
+
+    dd span {
+        font-size: 14px;
+        gap: 5px
+    }
+
+    .career {
+        grid-template-columns: 1fr;
+        margin-top: 36px
+    }
+
+    .career p {
+        font-size: 16px
+    }
+
+    #contact address {
+        position: static;
+        margin-top: 24px
+    }
+
+    #contact p:not(.closing) {
+        font-size: 16px
+    }
+}
+
+@media(max-width:480px) {
+    h1 small {
+        display: none
+    }
+
+    nav {
+        font-size: 11px
+    }
+
+    h1 img {
+        width: 35px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    :root {
+        scroll-behavior: auto
+    }
+
+    .card,
+    .card img,
+    .card h3,
+    nav a,
+    .actions a {
+        transition: none
+    }
+}
+@font-face {
+    font-family: "Betania Patmos";
+    src: url(assets/BetaniaPatmos-Regular.ttf) format("truetype");
+    font-display: swap;
+}
+
+main > section {
+    max-width: none;
+    padding-inline: 0;
+}
+
+.inner {
+    width: min(100% - 240px, 1680px);
+    margin-inline: auto;
+}
+
+header > a img { width: 58px; }
+#project, #contact { box-shadow: none; clip-path: none; }
+#hero { padding-block: 0; }
+#hero > .inner {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    height: 100%;
+}
+.intro h2 {
+    font: 400 120px/1.2 "Betania Patmos", cursive;
+    margin: 8px 0 24px;
+    text-transform: none;
+}
+.lead, .intro > p { line-height: 1.5; }
+.art { position: relative; inset: auto; }
+#project, #about { padding-top: 80px; }
+.heading h2 { font-size: 64px; line-height: 1.5; }
+.filters button { line-height: 1.5; }
+.actions a, .filters button, button { border-radius: 999px; }
+.actions a { border: 1px solid #bbb; }
+.filters button[aria-pressed="false"]:not(:hover) { border-color: #aaa; }
+.card-image { aspect-ratio: 1084 / 610; }
+.card > a { display: block; cursor: pointer; }
+.card > a:focus-visible { outline-offset: -4px; }
+.card .meta { font-size: 16px; line-height: 1.5; }
+.card h3 { margin: 4px 0; line-height: 1.5; }
+.philosophy > h4, .philosophy p { font-size: 16px; line-height: 1.5; }
+.philosophy dd span { font-size: 14px; line-height: 1.5; }
+.philosophy dd img[src$="/Group.svg"] {
+    width: 30px;
+    height: 30px;
+    padding: 3px;
+    margin: 0;
+    background: var(--clay);
+    border-radius: 9px;
+}
+#contact address { right: 0; }
+
+@media (min-width: 961px) {
+    .card {
+        width: 1084px;
+        margin-left: -542px;
+        transform: translateX(calc(var(--offset) * 1108px)) scale(.82);
+    }
+    .card.current { transform: none; }
+    .viewport { height: 750px; }
+}
+
+@media (max-width: 960px) {
+    .inner { width: 90%; }
+    header > a img { width: 42px; }
+    #hero { padding-block: 40px; }
+    #hero > .inner { display: block; }
+    .intro h2 { font-size: clamp(44px, 12vw, 108px); }
+    .heading h2 { font-size: clamp(36px, 8vw, 64px); }
+    .filters { flex-wrap: wrap; }
+    .filters button { padding-inline: clamp(7px, 2vw, 16px); }
+}
+
+/* Keep the header in flow while it stays at the top of the viewport. */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--cream);
+}
+
+:root {
+    scroll-padding-top: 77px;
+}
+
+@media (max-width: 960px) {
+    :root { scroll-padding-top: 72px; }
+}
+
+/* Extend the header background while aligning navigation with the content. */
+body:not(.project-detail) > header {
+    max-width: none;
+    padding-inline: max(120px, calc((100% - 1680px) / 2));
+}
+
+@media (max-width: 960px) {
+    body:not(.project-detail) > header { padding-inline: 5vw; }
+}
+
+.viewport.dragging .card { transition: none; translate: var(--drag-x) 0; }
+.viewport.dragging, .viewport.dragging * { cursor: grabbing; }
+
+/* About me and the standalone Skills & Tools section */
+#about { padding-bottom: 80px; }
+.heading .section-title, #skills .section-title, #contact .section-title {
+    color: var(--blue);
+    font-size: clamp(30px, 10vw, 80px);
+    line-height: 1.2;
+    font-weight: 700;
+}
+.section-title small {
+    display: block;
+    font-size: 12px;
+    line-height: 1.2;
+    letter-spacing: .3em;
+    color: var(--clay);
+    margin-bottom: 4px;
+}
+.section-title em {
+    font-family: "Betania Patmos", cursive;
+    font-weight: 400;
+}
+#contact .section-title {
+    color: var(--paper);
+    margin-bottom: 40px;
+}
+@media (min-width: 961px) {
+    #about .heading { margin-left: -40px; }
+}
+.bio { align-items: center; margin-top: 40px; }
+#about .career { margin-top: 40px; }
+.philosophy h3 { line-height: 1.2; }
+.philosophy > h4 { line-height: 19px; }
+.philosophy p { font-size: 14px; line-height: 21px; margin: 0; }
+.philosophy [data-rise] + [data-rise] { margin-top: 8px; }
+#skills { background: var(--paper); padding-block: 80px; }
+#skills .inner > p { margin-top: 12px; color: var(--gray); font-size: 24px; line-height: 1.2; }
+.skill-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 24px; margin-top: 40px; }
+.skill-grid article {
+    display: flex; flex-direction: column; min-height: 394px; padding: 29px;
+    background: white; border: 1px solid #bbb; border-radius: 12px;
+}
+.skill-icon { display: grid; place-items: center; height: 118px; }
+.skill-grid h3 { margin-block: 12px 20px; text-align: center; font-size: 40px; line-height: 1.2; }
+.skill-grid ul { display: flex; flex-wrap: wrap; gap: 12px; list-style: none; margin-bottom: 28px; }
+.skill-grid li img { width: 45px; height: 45px; }
+.skill-grid article p { margin-top: auto; padding-top: 24px; font-size: 24px; line-height: 29px; }
+@media (max-width: 960px) {
+    #skills, #about { padding-block: 48px; }
+    .skill-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 24px; }
+    .skill-grid article { min-height: 340px; padding: 20px; }
+    .skill-grid h3 { font-size: 30px; }
+    .skill-grid article p, #skills .inner > p { font-size: 18px; line-height: 1.45; }
+    .skill-grid article p { margin-top: 16px; }
+    .skill-grid li img { width: 36px; height: 36px; }
+}
+@media (max-width: 640px) {
+    .skill-grid { grid-template-columns: 1fr; }
+    .skill-grid article { min-height: 0; }
+    .skill-grid ul { gap: 8px; }
+}
+
+#intro-title > span { font-family: Pretendard, sans-serif; font-weight: 700; }
